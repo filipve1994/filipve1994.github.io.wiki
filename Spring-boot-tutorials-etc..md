@@ -1,0 +1,1 @@
+# Bookmarks for spring boot and cloud etc.
