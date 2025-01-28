@@ -17,3 +17,7 @@
 * https://www.baeldung.com/jpa-criteria-querydsl-differences
 * https://github.com/eugenp/tutorials/tree/master/persistence-modules/spring-data-jpa-simple
 * 
+
+## enums jpa
+
+* https://dev.to/noelopez/spring-rest-working-with-enums-ma
