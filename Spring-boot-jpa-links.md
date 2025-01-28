@@ -21,3 +21,8 @@
 ## enums jpa
 
 * https://dev.to/noelopez/spring-rest-working-with-enums-ma
+
+## projections
+
+* https://docs.spring.io/spring-data/jpa/reference/repositories/projections.html#projections.interfaces
+
