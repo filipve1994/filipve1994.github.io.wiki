@@ -7,3 +7,10 @@
 * https://www.geeksforgeeks.org/spring-security-preauthorize-annotation-for-method-security/
 * https://github.com/incikucuk/ScheduleManagerSystem-SpringBoot-PostgreSQL/tree/main/src/main/java/com/ikucuk/taskmng_spring
 * 
+
+## jwt
+
+* https://www.codefro.com/2024/08/29/advanced-spring-boot-security-implementing-oauth2-jwt-and-custom-authentication/
+* https://github.com/eugenp/tutorials/tree/master/spring-security-modules/spring-security-oidc
+* https://medium.com/@kjavaman12/testing-securitycontextholder-in-spring-security-tests-with-withmockuser-38ce8060088b
+* 
